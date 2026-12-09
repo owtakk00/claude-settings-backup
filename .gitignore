@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# claude-settings-backup が作るバックアップ(アカウント情報やメモリが入っている)
+# 保存先をうっかりリポジトリの中にしても、コミットされないようにする
+claude-backup_*.zip
+claude-backup_*.zip.part
