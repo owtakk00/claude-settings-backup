@@ -1,0 +1,16 @@
+# claude-settings-backup の設定
+# パスでは ~ と %USERPROFILE% のような環境変数が使える
+
+# zip を置くフォルダ
+backup_dir = 'G:\マイドライブ\Backups\Claude'
+
+# 残す zip の数(古いものから消す)
+keep = 30
+
+# history.jsonl(プロンプト履歴。平文)を含めるか
+include_history = false
+
+# 追加で含めるファイル・フォルダ(~/.claude からの相対パス)
+# 例: hooks や statusline 用に自分で置いたスクリプト
+#   extra_paths = ['hooks', 'statusline.py']
+extra_paths = []
